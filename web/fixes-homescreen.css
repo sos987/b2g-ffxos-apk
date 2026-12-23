@@ -1,0 +1,7 @@
+body, gaia-app-icon, gaia-container { font-family: 'Fira Sans', sans-serif; }
+gaia-app-icon { -webkit-user-drag: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+/* Gecko applied the component's own rule from inside its shadow tree; without it the icons don't scroll */
+gaia-container { position: relative; }
+#panels { scroll-snap-type: x mandatory; }
+#panels > * { scroll-snap-align: start; scroll-snap-stop: always; }
+#panels::-webkit-scrollbar, .scrollable::-webkit-scrollbar { display: none; }

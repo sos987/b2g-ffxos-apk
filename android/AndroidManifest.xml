@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.gaiaport" android:versionCode="2" android:versionName="0.2">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <queries>
+        <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+    </queries>
+    <application android:label="Gaia Home" android:icon="@mipmap/ic_launcher" android:theme="@style/App" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".HomeActivity" android:exported="true" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.home">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+        </activity>
+        <activity android:name=".ClockActivity" android:label="Clock" android:icon="@mipmap/ic_clock" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.clock"/>
+        <activity android:name=".CalendarActivity" android:label="Calendar" android:icon="@mipmap/ic_calendar" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.calendar"/>
+        <activity android:name=".PhoneActivity" android:label="Phone" android:icon="@mipmap/ic_phone" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.phone"/>
+        <activity android:name=".ContactsActivity" android:label="Contacts" android:icon="@mipmap/ic_contacts" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.contacts"/>
+        <activity android:name=".MessagesActivity" android:label="Messages" android:icon="@mipmap/ic_messages" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.messages"/>
+        <activity android:name=".SettingsActivity" android:label="Settings" android:icon="@mipmap/ic_settings" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.settings"/>
+        <activity android:name=".MusicActivity" android:label="Music" android:icon="@mipmap/ic_music" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.music"/>
+        <activity android:name=".GalleryActivity" android:label="Gallery" android:icon="@mipmap/ic_gallery" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.gallery"/>
+        <activity android:name=".VideoActivity" android:label="Video" android:icon="@mipmap/ic_video" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.video"/>
+        <activity android:name=".EmailActivity" android:label="E-Mail" android:icon="@mipmap/ic_email" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.email"/>
+        <activity android:name=".UsageActivity" android:label="Usage" android:icon="@mipmap/ic_usage" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.usage"/>
+        <activity android:name=".CalculatorActivity" android:label="Calculator" android:icon="@mipmap/ic_calculator" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|fontScale|locale|layoutDirection"
+            android:windowSoftInputMode="adjustResize" android:taskAffinity="com.gaiaport.calculator"/>
+        <receiver android:name=".AlarmReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

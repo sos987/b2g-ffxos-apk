@@ -1,0 +1,10 @@
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#111413;color:#fff;-webkit-tap-highlight-color:transparent;user-select:none}
+body{display:flex;flex-direction:column}
+header{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 20px;text-align:end;font-weight:300}
+#expr{font-size:22px;min-height:30px;color:#9fb0b3;white-space:nowrap;overflow-x:auto;direction:rtl;unicode-bidi:plaintext;scrollbar-width:none}
+#out{font-size:64px;line-height:76px;white-space:nowrap;overflow:hidden}
+#keys{height:62%;display:grid;grid-template:repeat(5,1fr)/repeat(4,1fr);gap:1px;background:#000;border-top:1px solid #000}
+button{border:0;color:#fff;background:#2d3233;font:300 30px 'Fira Sans',sans-serif}
+.wide{grid-column:span 2}.fn{background:#222728;color:#9fb0b3;font-size:24px}.op{background:#222728;color:#00caf2;font-size:34px}.eq{background:#00aac5}
+button:active{background:#00caf2;color:#fff}

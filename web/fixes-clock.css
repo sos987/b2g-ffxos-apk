@@ -1,0 +1,7 @@
+/* Chromium lays out buttons and range inputs a little differently from Gecko */
+#timer-panel button, .stopwatch-start { text-align: center; }
+#alarm-volume-input { height: 3rem; background: transparent; margin: 0; }
+#alarm-volume-input::-webkit-slider-runnable-track { height: 2px; background: #a6b4b6; }
+#alarm-volume-input::-webkit-slider-thumb { -webkit-appearance: none; width: 2.4rem; height: 2.4rem; margin-top: -1.1rem; border-radius: 50%; background: #00caf2; }
+/* let the app's own gesture code have these swipes instead of the browser */
+#value-selector, .picker-hours-wrapper, .picker-minutes-wrapper { touch-action: none; }

@@ -1,0 +1,4 @@
+The home screen and all apps except Calculator come from Gaia, the Firefox OS user interface, by the Mozilla B2G/Gaia team
+(https://github.com/mozilla-b2g/gaia), Apache License 2.0, taken from the B2GDroid nightly of 22 January 2016 and modified
+to run in Android WebView. Fira Sans: SIL Open Font License 1.1. This is an unofficial build, not made or endorsed by Mozilla.
+Calculator is new code. Phone, Messages, Contacts and Settings use made-up data and don't touch the phone's own.
